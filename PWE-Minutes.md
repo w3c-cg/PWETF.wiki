@@ -1,4 +1,5 @@
 A record of PWE Meeting minutes
+* [2019-11-14](https://www.w3.org/2019/11/14-pwe-minutes.html)
 * [2019-07-11](https://www.w3.org/2019/07/11-pwe-minutes.html)
 * [2019-06-13](https://www.w3.org/2019/06/13-pwe-minutes.html)
 * [2019-05-09](https://www.w3.org/2019/05/09-pwe-minutes.html)
