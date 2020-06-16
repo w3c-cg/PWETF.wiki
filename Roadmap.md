@@ -24,7 +24,7 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 * Gather procedures from other organizations, including principles
 * Draft updated procedures 
 * Get legal and practical review
-* Ultimately update (Procedures)[https://www.w3.org/Consortium/pwe/#Procedures]
+* Ultimately update [Procedures](https://www.w3.org/Consortium/pwe/#Procedures)]
 
 
 ## Training
