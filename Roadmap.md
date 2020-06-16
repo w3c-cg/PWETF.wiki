@@ -1,6 +1,6 @@
 # PWE Roadmap
 
-Note: There are not yet dates or timelines on this project.
+Note: There are not yet dates or timelines on this project (but there are about to be...)
 
 ## Goals:
 * System that functionally implementation of CEPC in existing and future W3C
