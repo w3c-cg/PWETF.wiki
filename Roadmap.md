@@ -14,17 +14,21 @@ Note: There are not yet dates or timelines on this project.
 * plan W3C LE Ombuds selection
 
 ## Investigation program
-* Some scenarios require investigation or anonymous investigation. This can be months- or years-long process, involving legal expertise as well as @@@. W3C staff has not been trained to do this, and it is a full-time job. This is likely to come up approximately 2/year. 
-* Step 1: Information gathering about other organizations' investigation processes
-* @@@@
+On a limited basis, some complex issues may arise which need additional inquiry
+* Gather information on existing resources and when those may be called on
+* Gather information on existing advisory options when needed
+* Gather information on outsourcing options once LE commences
 
-## Procedures for CEPC
-* Wait until the ombuds program has some changes (selection, preliminary training)
-* @@@@
-* @@@@
+## CEPC Procedures
+We need clear procedures for how Ombuds should handle potential violations of CEPC
+* Gather procedures from other organizations, including principles
+* Draft updated procedures 
+* Get legal and practical review
+
 
 ## Training
-* general training
-* ombuds training
-* leadership training
-* 
+* Finalizing and providing de-escalation training for W3C Chairs, TF Facilitators, staff, and W3C participants
+* Training Ombuds how to handle more sensitive issues
+* Training Ombuds in proper application of CEPC Procedures
+* Ongoing training 
+
