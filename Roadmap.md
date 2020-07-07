@@ -28,6 +28,8 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 
 
 ## Training
+* Build a resource library to support learning and discussion of CEPC issues, including belonging and discrimination
+* Offer discussion opportunities at W3C events to discuss DEI issues and activities
 * Finalizing and providing de-escalation training for W3C Chairs, TF Facilitators, staff, and W3C participants
 * Training Ombuds how to handle more sensitive issues
 * Training Ombuds in proper application of CEPC Procedures
