@@ -9,13 +9,12 @@ Note: There are not yet dates or timelines on this project (but there are about 
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | confirm current MIT (possibly other hosts) Ombuds - ensure that role is limited but not eliminated     | Judy/Ralph | 2020 4Q |
-
-* confirm current MIT (possibly other hosts) Ombuds - ensure that role is limited but not eliminated
-* define interim W3C Ombuds role
-* reconsider W3C Ombuds contacts
-* identify W3C Legal Entity (LE) Ombuds needs
-* plan W3C LE Ombuds resourcing
-* plan W3C LE Ombuds selection
+| define interim W3C Ombuds role | |
+|define selection criteria for W3C ombuds |PWE CG| 2020 Q3|
+|select new W3C Ombuds | |
+| identify W3C Legal Entity (LE) Ombuds needs | |
+| plan W3C LE Ombuds resourcing | |
+| plan W3C LE Ombuds selection | |
 
 ## Investigation program
 On a limited basis, some complex issues may arise which need additional inquiry
