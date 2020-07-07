@@ -6,6 +6,10 @@ Note: There are not yet dates or timelines on this project (but there are about 
 * System that functionally implementation of CEPC in existing and future W3C
 
 ## Ombuds Program
+| Task        | Person           | Date  |
+| ------------- |:-------------| -----|
+| confirm current MIT (possibly other hosts) Ombuds - ensure that role is limited but not eliminated     | Judy/Ralph | 2020 4Q |
+
 * confirm current MIT (possibly other hosts) Ombuds - ensure that role is limited but not eliminated
 * define interim W3C Ombuds role
 * reconsider W3C Ombuds contacts
