@@ -36,7 +36,7 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 | Refine draft procedures per legal and practical review | PWE CG | 2021 Q2
 | Get W3M and AB review | W3M and AB | 2021 Q2
 | Get AC review | AC | 2021 Q2??
-| Update Procedures and [link (https://www.w3.org/Consortium/pwe/#Procedures)] from Process | |
+| Update [Procedures](https://www.w3.org/Consortium/pwe/#Procedures) from Process | |
 
 ## Training
 | Task        | Person           | Date  |
