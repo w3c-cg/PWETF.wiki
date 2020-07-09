@@ -27,9 +27,9 @@ On a limited basis, some complex issues may arise which need additional inquiry
 We need clear procedures for how Ombuds should handle potential violations of CEPC
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
-| Gather procedures from other organizations, including principles ||
-| Draft updated procedures | PWE CG| |
-| Get legal and practical review ||
+| Gather procedures from other organizations, including principles |Need PWE volunteer|2020 Q3
+| Draft updated procedures to match updated CEPC | Need PWE volunteer|2020 Q4 |
+| Get legal and practical review | Spec Expts Counsel |2021 Q1
 | Ultimately update [Procedures](https://www.w3.org/Consortium/pwe/#Procedures) ||
 
 ## Training
