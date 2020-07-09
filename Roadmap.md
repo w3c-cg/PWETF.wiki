@@ -28,6 +28,7 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | Gather procedures from other organizations, including principles |Need PWE volunteer|2020 Q3
+| Determine types of procedures needed (CEPC-visible?; Ombuds coordination? Other? |PWE CG| 2020 Q3
 | Draft updated procedures to match updated CEPC | Need PWE volunteer|2020 Q4 |
 | Get legal review | Spec Expts Counsel |2021 Q1
 | Get practical review | Ombuds; poss others? |2021 Q1
