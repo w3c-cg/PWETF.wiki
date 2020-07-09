@@ -29,8 +29,12 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 | ------------- |:-------------| -----|
 | Gather procedures from other organizations, including principles |Need PWE volunteer|2020 Q3
 | Draft updated procedures to match updated CEPC | Need PWE volunteer|2020 Q4 |
-| Get legal and practical review | Spec Expts Counsel |2021 Q1
-| Ultimately update [Procedures](https://www.w3.org/Consortium/pwe/#Procedures) ||
+| Get legal review | Spec Expts Counsel |2021 Q1
+| Get practical review | Ombuds; poss others? |2021 Q1
+| Refine draft procedures per legal and practical review | PWE CG | 2021 Q2
+| Get W3M and AB review | W3M and AB | 2021 Q2
+| Get AC review | AC | 2021 Q2??
+| Update Proceeders and link (https://www.w3.org/Consortium/pwe/#Procedures) | |
 
 ## Training
 | Task        | Person           | Date  |
