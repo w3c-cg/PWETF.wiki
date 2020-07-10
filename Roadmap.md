@@ -1,6 +1,9 @@
 # PWE Roadmap
 
-Note: There are not yet dates or timelines on this project (but there are about to be...)
+Status: 
+* Elements of the Roadmap are still in development, with most in place but some still to be added. 
+* Some dates are in place; others to be added; all will need to be rechecked across sections to ensure some quarterly balance. 
+* Some tasks have been assigned to individuals; some to groups as appropriate; some still need volunteers. 
 
 ## Goals:
 * System that functionally implementation of CEPC in existing and future W3C
