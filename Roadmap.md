@@ -1,23 +1,23 @@
 # PWE Roadmap
 
 Status: 
-* Elements of the Roadmap are still in development, with most in place but some still to be added. 
-* Some dates are in place; others to be added; all will need to be rechecked across sections to ensure some quarterly balance. 
+* Content of the Roadmap is still in development. 
+* Dates are preliminary, and will need to be balanced across different sections of roadmap and available PWE CG resources.
 * Some tasks have been assigned to individuals; some to groups as appropriate; some still need volunteers. 
 
 ## Goals:
-* System that functionally implementation of CEPC in existing and future W3C
+* A system that ensures functional implementation of CEPC in existing and future W3C
 
 ## Ombuds Program
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
-| confirm current MIT (possibly other hosts) Ombuds - ensure that role is limited but not eliminated     | Judy/Ralph | 2020 4Q |
-| define interim W3C Ombuds role | |
-|define selection criteria for W3C ombuds |PWE CG| 2020 Q3|
-|select new W3C Ombuds | |
-| identify W3C Legal Entity (LE) Ombuds needs | |
-| plan W3C LE Ombuds resourcing | |
-| plan W3C LE Ombuds selection | |
+| Confirm current MIT (possibly other hosts) Ombuds, and ensure that role is limited but not eliminated| Judy/Ralph | 2020 3Q - 4Q 
+| Define interim W3C Ombuds role | PWE CG | 2020 3Q
+| Define selection criteria for W3C Ombuds | PWE CG | 2020 Q3 
+| Identify W3C Legal Entity (LE) Ombuds needs | PWE CG | 2020 Q4
+| Select new W3C Ombuds | ? | 2021 1Q
+| Provide input to W3C LE Ombuds resourcing | ? | 2021 Q1
+| Plan W3C LE Ombuds selection | ? | 2021 Q2
 
 ## Investigation program: Ralph and Judy, 2020 Q4
 On a limited basis, some complex issues may arise which need additional inquiry
@@ -44,10 +44,10 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 ## Training
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
-| Ensure that PWE CG itself is better cross-trained in DEI issues |  | 2020 Q3
-| Build a resource library to support learning and discussion of CEPC issues, including belonging and discrimination | | 2020 Q3
-| Offer discussion opportunities at W3C events to discuss DEI issues and activities || ongoing
-| Finalize and provide de-escalation training for W3C Chairs, TF Facilitators, staff, and W3C participants ||
-| Find or develop a training program for Ombuds on how to handle more sensitive and/or severe issues ||
-| Train Ombuds in proper application of CEPC Procedures||
-| Ensure ongoing training, including availability of online learning and training resources||
+| Ensure that PWE CG itself is better cross-trained in DEI issues | PWE Volunteer? | 2020 Q3
+| Build a resource library to support learning and discussion of CEPC issues, including belonging and discrimination | PWE Volunteer? | 2020 Q3 - Q4
+| Offer discussion opportunities at W3C events to discuss DEI issues and activities | PWE & Comm? | ongoing
+| Finalize and provide de-escalation training for W3C Chairs, TF Facilitators, staff, and W3C participants | PWE? Consultant? | onoing
+| Find or develop a training program for Ombuds on how to handle more sensitive and severe issues | Consultant? | 2021 Q1?
+| Train Ombuds in proper application of CEPC Procedures| ? |2021 Q2? | 
+| Ensure ongoing training, including availability of online learning and training resources| PWE CG? |
