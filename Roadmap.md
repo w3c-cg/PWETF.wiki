@@ -2,8 +2,8 @@
 
 Status: 
 * Content of the Roadmap is still in development. 
-* Dates are preliminary, and will need to be balanced across different sections of roadmap and available PWE CG resources.
-* Some tasks have been assigned to individuals; some to groups as appropriate; some still need volunteers. 
+* Dates are preliminary and need to be balanced across quarters, sub-topics, and resources.
+* Task assignments are preliminary and need review and confirmation.  
 
 ## Goals:
 * A system that ensures functional implementation of CEPC in existing and future W3C
@@ -21,10 +21,16 @@ Status:
 
 ## Investigation program: Ralph and Judy, 2020 Q4
 On a limited basis, some complex issues may arise which need additional inquiry
-* Gather information on existing resources and when those may be called on
-* Gather information on existing advisory options when needed
-* Gather information on outsourcing options once LE commences
-* Ensure potential retainer costs built into LE professional specialties plan
+| Task        | Person           | Date  |
+| ------------- |:-------------| -----|
+| Develop brief use case taxonomy for taking limited issues to investigation | PWE CG | 2020 4Q
+| Gather info on existing investigational resources and parameters for use | Judy, Ralph | 2020 3Q
+| Gather info on existing advisory resources when needed | Judy, Ralph | 2020 3Q
+| Develop procedures and timelines for engaging investigation | PWE CG | 2020 4Q
+| Ensure potential retainer costs built into LE professional specialties plan | Judy, Bill? | 2020 4Q
+| Gather info on outsourcing options for once LE commences | Judy, Ralph | 2021 1Q
+| Get legal review | Spec Expts Counsel |2021 Q1
+| Get practical review | Ombuds; poss others? |2021 Q1
 
 ## CEPC Procedures
 We need clear procedures for how Ombuds should handle potential violations of CEPC
