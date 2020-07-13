@@ -1,5 +1,8 @@
 # PWE Roadmap
 
+The PWE CG has developed an updated Code of Ethics and Professional Conduct, which is in its last stages of Advisory Committee review.
+There is much to do to operationalize that, including promoting, developing training, and ensuring that processes and practices are established, promoted, and implemented. This PWE Roadmap provides a draft of potential next steps, by whom, and when, for discussion in PWE CG's July 14th meeting.
+
 Status: 
 * Content of the Roadmap is still in development. 
 * Dates are preliminary and need to be balanced across quarters, sub-topics, and resources.
@@ -51,7 +54,7 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | Ensure that PWE CG itself is better cross-trained in DEI issues | PWE Volunteer? | 2020 Q3
-| Build a resource library to support learning and discussion of CEPC issues, including belonging and discrimination | PWE Volunteer? | 2020 Q3 - Q4
+| Build resource library to support learning and discussion of CEPC issues, including belonging and discrimination | PWE Volunteer? | 2020 Q3 - Q4
 | Offer discussion opportunities at W3C events to discuss DEI issues and activities | PWE & Comm? | ongoing
 | Finalize and provide de-escalation training for W3C Chairs, TF Facilitators, staff, and W3C participants | PWE? Consultant? | onoing
 | Find or develop a training program for Ombuds on how to handle more sensitive and severe issues | Consultant? | 2021 Q1?
