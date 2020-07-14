@@ -22,7 +22,7 @@ Status:
 | Provide input to W3C LE Ombuds resourcing | ? | 2021 Q1
 | Plan W3C LE Ombuds selection | ? | 2021 Q2
 
-## Investigation program: Ralph and Judy, 2020 Q4
+## Investigation program
 On a limited basis, some complex issues may arise which need additional inquiry
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
