@@ -30,6 +30,7 @@ On a limited basis, some complex issues may arise which need additional inquiry
 | Gather info on existing investigational resources and parameters for use | Judy, Ralph | 2020 3Q
 | Gather info on existing advisory resources when needed | Judy, Ralph | 2020 3Q
 | Develop procedures and timelines for engaging investigation | PWE CG | 2020 4Q
+| Gather info to estimate potential costs of investigational program | PWE CG? | 2021 1Q
 | Ensure potential retainer costs built into LE professional specialties plan | Judy, Bill? | 2020 4Q
 | Gather info on outsourcing options for once LE commences | Judy, Ralph | 2021 1Q
 | Get legal review | Spec Expts Counsel |2021 Q1
