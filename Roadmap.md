@@ -55,6 +55,7 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | Ensure that PWE CG itself is better cross-trained in DEI issues | PWE Volunteer? | 2020 Q3
+| Train Chairs and W3C Community on new CEPC asap | PWE CG and Philippe | 2020 Q3
 | Build resource library to support learning and discussion of CEPC issues, including belonging and discrimination | PWE Volunteer? | 2020 Q3 - Q4
 | Offer discussion opportunities at W3C events to discuss DEI issues and activities | PWE & Comm? | ongoing
 | Finalize and provide de-escalation training for W3C Chairs, TF Facilitators, staff, and W3C participants | PWE? Consultant? | onoing
