@@ -10,7 +10,7 @@ The Inclusion and Diversity Community Group (IDCG) has identified **Outreach** a
 
 ## Volunteers for Outreach and/or Messaging activities
 (Incomplete list, check against [recent meeting minutes](https://www.w3.org/2020/07/16-idcg-minutes.html#t05) and/or original Wiki action item edit history)
-* Vagner Dinez
+* Vagner Diniz
 * Coralie Mercier
 * Barbara Hochgesang
 * Judy Brewer
