@@ -9,10 +9,12 @@ The Inclusion and Diversity Community Group (IDCG) has identified **Outreach** a
 * Task assignments are preliminary and need review and confirmation. 
 
 ## Volunteers for Outreach and/or Messaging activities
+(Incomplete list, check against meeting minutes and/or prior Wiki action item edit history)
 * Vagner Dinez
 * Coralie Mercier
-* Barbara @@
+* Barbara Hochgesang
 * Judy Brewer
+* Tess? 
 * (Gather other names from meeting notes and earlier action items)
 
 ## Reference Statement, currently under W3C Advisory Committee review: 
@@ -29,7 +31,7 @@ Sources of action ideas in this table:
 
 | Task        | Person           | GH Issue|
 | ------------- |:-------------| -----|
-| Develop list of relevant conferences to reach out to | who? | GH Issue? 
+| Develop list of relevant conferences to reach out to | who? | [GH issue #2](https://github.com/w3c/idcg/issues/2) 
 | Develop outreach messaging for conferences | who? | GH issue?
 | Develop list of potential organizations to partner with | who? | GH Issue?
 | Promote awareness on race and tech through W3C communications | Coralie? | GH issue #?
