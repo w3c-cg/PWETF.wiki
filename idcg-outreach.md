@@ -23,11 +23,22 @@ The Inclusion and Diversity Community Group (IDCG) has identified **Outreach** a
 * (DRAFT) Reach out to communities of color with regard to the potential relevance of W3C work, the opportunity to provide input on W3C priorities and to engage with W3C in developing web standards, and W3C's commitment to ensure that it becomes a more welcoming environment for communities of color. Review and update W3C messaging to be more inclusive, and to support more effective outreach to communities of color. 
 
 ## IDCG Outreach and Messaging potential sub-actions and/or related actions in other areas of IDCG work.
+* Sources of action ideas in this table: 
+** [https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html](https://lists.w3.org/Archives/Public/public-idcg/2020Jul/0013.html)
+** [https://github.com/w3c/idcg/wiki/Ideas-for-ID-CG-actions](https://github.com/w3c/idcg/wiki/Ideas-for-ID-CG-actions)
+
 | Task        | Person           | GH Issue|
 | ------------- |:-------------| -----|
 | Develop list of relevant conferences to reach out to | who? | GH Issue? 
 | Develop outreach messaging for conferences | who? | GH issue?
 | Develop list of potential organizations to partner with | who? | GH Issue?
+| Promote awareness on race and tech through W3C communications | Coralie? | GH issue #?
+| Develop talking points to improve engagement with different communities | Who? | [GH issue 10](https://github.com/w3c/idcg/issues/10)
+| Partner with black tech communities to promote engagement in tech standards | Who? | [GH issue 12](https://github.com/w3c/idcg/issues/12)
+| Build more diverse organizations into W3C business development contacts lists | Alan Bird | GH issue #?
+| Encourage W3C Member organizations to nominate diverse representatives to W3C work | Jeff, Coralie, others? | GH issues #?
+| Offer open office hours for input, exploration, support, mentoring | (under another area of activities? | GH issue #?
+| Reach in, to engage W3C Membership and participants in IDCG and DEI activities | Who? | [GH issue 13](https://github.com/w3c/idcg/issues/13) 
 
 ## Participating in IDCG Outreach and Messaging activities
 * How to join this work: @@@@
