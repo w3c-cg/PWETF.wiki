@@ -6,7 +6,7 @@ The Inclusion and Diversity Community Group (IDCG) has identified **Outreach** a
 
 ## Status: 
 * Suggested activities are preliminary and under exploration. Some activities in this section may overlap with activities in one or two other areas of planned IDCG activities, and those overlaps may need to be sorted out; or some areas of work may be complementary. 
-* Task assignments are preliminary and need review and confirmation. 
+* Sub-actions and task assignments are preliminary and need review and confirmation. 
 
 ## Volunteers for Outreach and/or Messaging activities
 (Incomplete list, check against [recent meeting minutes](https://www.w3.org/2020/07/16-idcg-minutes.html#t05) and/or original Wiki action item edit history)
