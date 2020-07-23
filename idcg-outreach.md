@@ -1,4 +1,4 @@
-**NOTE: This is a temporary IDCG Wiki page in PWE CG space, which will be moved to the IDCG repo as soon as an access problem is resolved in IDCG GH space. The page currently contains contents for both Outreach and Messaging activities.**
+**NOTE: This is a temporary IDCG Wiki page in PWE CG space, which will be moved to the IDCG repo as soon as an access problem is resolved in IDCG GH space. The page currently contains contents for both IDCG Outreach and Messaging activities. Other IDCG info is all over at the [IDCG Wiki](https://github.com/w3c/idcg/wiki)**
 
 # IDCG Actions -- Outreach and Messaging -- Overview
 
