@@ -9,13 +9,12 @@ The Inclusion and Diversity Community Group (IDCG) has identified **Outreach** a
 * Task assignments are preliminary and need review and confirmation. 
 
 ## Volunteers for Outreach and/or Messaging activities
-(Incomplete list, check against meeting minutes and/or prior Wiki action item edit history)
+(Incomplete list, check against [recent meeting minutes](https://www.w3.org/2020/07/16-idcg-minutes.html#t05) and/or original Wiki action item edit history)
 * Vagner Dinez
 * Coralie Mercier
 * Barbara Hochgesang
 * Judy Brewer
-* Tess? 
-* (Gather other names from meeting notes and earlier action items)
+* (Gather other names from earlier meeting notes and earlier action item list)
 
 ## Reference Statement, currently under W3C Advisory Committee review: 
 * [https://www.w3.org/2002/09/wbs/33280/blm-statement/](https://www.w3.org/2002/09/wbs/33280/blm-statement/)
