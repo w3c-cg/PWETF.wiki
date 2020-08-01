@@ -6,6 +6,7 @@ This page contains discussion questions, considerations, and notes to implement 
 
 ## PWE Training Roadmap action items
 * [Training section of PWE Roadmap](https://github.com/w3c/PWETF/wiki/Roadmap#training)
+* Review and discuss additional action items on CEPC training plan
 
 ## Audiences for training
 * Who are our potential audiences? 
