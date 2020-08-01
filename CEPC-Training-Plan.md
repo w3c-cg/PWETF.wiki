@@ -4,7 +4,7 @@ THIS PAGE IS A STUB, IN DEVELOPMENT
 
 This page contains discussion questions, considerations, and notes to implement action items involved in Training portion of Roadmap.
 
-## PWE Training Roadmap action items, who, timeline, who, etc
+## PWE Training Roadmap action items
 * [Training section of PWE Roadmap](https://github.com/w3c/PWETF/wiki/Roadmap#training)
 
 ## Audiences for training
