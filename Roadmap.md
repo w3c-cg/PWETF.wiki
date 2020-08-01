@@ -52,7 +52,7 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 | Update [Procedures](https://www.w3.org/Consortium/pwe/#Procedures) from Process | |
 
 ## Training
-| Task        | Person           | Date  |
+| Task        | Person           | Date  | Status |
 | ------------- |:-------------| -----| ----- |
 | Ensure that PWE CG itself is better cross-trained in DEI issues | PWE Volunteer? | 2020 Q3 | Done 20200728?
 | Agree on W3C audiences to train, timeline, approach, depth | PWE CG | 2020 Q3 | 
