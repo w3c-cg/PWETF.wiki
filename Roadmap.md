@@ -53,12 +53,18 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 
 ## Training
 | Task        | Person           | Date  |
-| ------------- |:-------------| -----|
-| Ensure that PWE CG itself is better cross-trained in DEI issues | PWE Volunteer? | 2020 Q3
-| Train Chairs and W3C Community on new CEPC asap | PWE CG and Judy | 2020 Q3
-| Build resource library to support learning and discussion of CEPC issues, including belonging and discrimination | PWE Volunteer? | 2020 Q3 - Q4
-| Offer discussion opportunities at W3C events to discuss DEI issues and activities | PWE & Comm? | ongoing
-| Finalize and provide de-escalation training for W3C Chairs, TF Facilitators, staff, and W3C participants | PWE? Consultant? | onoing
-| Find or develop a training program for Ombuds on how to handle more sensitive and severe issues | Consultant? | 2021 Q1?
+| ------------- |:-------------| -----| ----- |
+| Ensure that PWE CG itself is better cross-trained in DEI issues | PWE Volunteer? | 2020 Q3 | Done 20200728?
+| Agree on W3C audiences to train, timeline, approach, depth | PWE CG | 2020 Q3 | 
+| Plan and develop or outsource CEPC training program | PWE CG, Judy | 2020 Q3 |
+| Identify sufficient resources for training program | PWE CG, Judy | 2020 Q3 |
+| Train W3C staff and Ombuds on new CEPC, test and discuss materials | PWE CG, Judy | 2020 Q3 |
+| Train WG, IG and BG Chairs and TF Facilitators on new CEPC | PWE CG, Judy | 2020 Q3 |
+| Train CG Chairs on new CPEC | PWE CG, Judy | 2020 Q4 |
+| Make CPEC training available to broader W3C community | PWE CG, Judy | 2020 4Q |
+| Offer discussion opportunities at W3C events to discuss DEI issues and activities | PWE & Comm? | ongoing |
+| Build resource library to support learning and discussion of CEPC issues, including belonging and discrimination | PWE Volunteer? | 2020 Q3 - Q4 |
+| Consider offering training on specific topics including conflict de-escalation; belonging; other? | Volunteers? Consultants? | 20204Q 
+| Find or develop a training program for Ombuds on how to handle more sensitive and severe issues | Consultant? | 2021 Q1? |
 | Train Ombuds in proper application of CEPC Procedures| ? |2021 Q2? | 
-| Ensure ongoing training, including availability of online learning and training resources| PWE CG? |
+| Ensure ongoing training, including availability of online learning and training resources| PWE CG? | 2021 Q1 & on  |
