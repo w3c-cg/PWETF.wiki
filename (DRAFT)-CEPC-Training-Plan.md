@@ -1,6 +1,6 @@
-# PWE Training Program on new CEPC
+# (DRAFT) PWE Training Program on new CEPC
 
-THIS PAGE IS A STUB, IN DEVELOPMENT
+THIS PAGE IS A DRAFT, STUB, IN DEVELOPMENT
 
 This page contains discussion questions, considerations, and notes to implement action items involved in Training portion of Roadmap.
 
@@ -11,8 +11,7 @@ This page contains discussion questions, considerations, and notes to implement 
 ## Audiences for training
 * Who are our potential audiences? 
 * What is the size of these potential audiences? 
-* What level of training do they need? 
-* How comprehensively do we reach each cohort? (e.g., Ombuds 100%, Chairs and Facilitators 90%, General W3C Participants 50%, etc, or something different?
+* What level of training do they need?
 
 ## Training approaches
 * Do we want a training that focuses on how CEPC helps W3C achieve certain organizational goals? 
