@@ -1,10 +1,10 @@
 # PWE Roadmap
 
 The PWE CG has developed an updated Code of Ethics and Professional Conduct, which is in its last stages of Advisory Committee review.
-There is much to do to operationalize that, including promoting, developing training, and ensuring that processes and practices are established, promoted, and implemented. This PWE Roadmap provides a draft of potential next steps, by whom, and when, for discussion in PWE CG's July 14th meeting.
+There is much to do to operationalize that, including promoting, developing training, and ensuring that processes and practices are established, promoted, and implemented. This DRAFT PWE Roadmap provides a draft of potential next steps, by whom, and when, for discussion in PWE CG's July 14th meeting.
 
 Status: 
-* Content of the Roadmap is still in development. 
+* Content of the Roadmap is still in development, and subject to change. 
 * Dates are preliminary and need to be balanced across quarters, sub-topics, and resources.
 * Task assignments are preliminary and need review and confirmation.  
 
