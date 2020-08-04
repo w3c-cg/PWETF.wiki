@@ -26,7 +26,8 @@ Status:
 
 ## Investigation program
 * Following are draft action items and dates.
-On a limited basis, some complex issues may arise which need additional inquiry
+* On a limited basis, some complex issues may arise which need additional inquiry
+
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | Develop brief use case taxonomy for taking limited issues to investigation | PWE CG | 2020 4Q
