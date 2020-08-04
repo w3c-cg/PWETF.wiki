@@ -13,6 +13,7 @@ Status:
 
 ## Ombuds Program
 * Following are draft action items and dates.
+
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | Confirm current MIT (possibly other hosts) Ombuds, and ensure that role is limited but not eliminated| Judy/Ralph | 2020 3Q - 4Q 
@@ -40,7 +41,8 @@ On a limited basis, some complex issues may arise which need additional inquiry
 
 ## CEPC Procedures
 * Following are draft action items and dates.
-We need clear procedures for how Ombuds should handle potential violations of CEPC
+* We need clear procedures for how Ombuds should handle potential violations of CEPC
+
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | Gather procedures from other organizations, including principles |Need PWE volunteer|2020 Q3
@@ -56,6 +58,7 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 
 ## Training
 * Following are draft action items and dates.
+
 | Task        | Person           | Date  | Status |
 | ------------- |:-------------| -----| ----- |
 | Ensure that PWE CG itself is better cross-trained in DEI issues | PWE Volunteer? | 2020 Q3 | Done 20200728?
