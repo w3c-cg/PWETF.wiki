@@ -12,6 +12,7 @@ Status:
 * A system that ensures functional implementation of CEPC in existing and future W3C
 
 ## Ombuds Program
+* Following are draft action items and dates.
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | Confirm current MIT (possibly other hosts) Ombuds, and ensure that role is limited but not eliminated| Judy/Ralph | 2020 3Q - 4Q 
@@ -23,6 +24,7 @@ Status:
 | Plan W3C LE Ombuds selection | ? | 2021 Q2
 
 ## Investigation program
+* Following are draft action items and dates.
 On a limited basis, some complex issues may arise which need additional inquiry
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
@@ -37,6 +39,7 @@ On a limited basis, some complex issues may arise which need additional inquiry
 | Get practical review | Ombuds; poss others? |2021 Q1
 
 ## CEPC Procedures
+* Following are draft action items and dates.
 We need clear procedures for how Ombuds should handle potential violations of CEPC
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
@@ -52,6 +55,7 @@ We need clear procedures for how Ombuds should handle potential violations of CE
 | Update [Procedures](https://www.w3.org/Consortium/pwe/#Procedures) from Process | |
 
 ## Training
+* Following are draft action items and dates.
 | Task        | Person           | Date  | Status |
 | ------------- |:-------------| -----| ----- |
 | Ensure that PWE CG itself is better cross-trained in DEI issues | PWE Volunteer? | 2020 Q3 | Done 20200728?
