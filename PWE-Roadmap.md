@@ -42,7 +42,7 @@ Status:
 
 ## CEPC Procedures
 * Following are draft action items and dates.
-* We need clear procedures for how Ombuds should handle potential violations of CEPC
+* We need clear procedures for how Ombuds should handle (reports of) potential violations of CEPC
 
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
