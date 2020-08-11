@@ -27,4 +27,9 @@ This page contains discussion questions, considerations, and notes to implement 
 * What different training approaches/styles exist and might be suitable? 
 * Link out to resources such as [EverFi](https://learn.everfi.com/cc-demo-sexual-harassment-training/?utm_source=bing&utm_medium=cpc&utm_campaign=CC%20-%20Competitors&utm_term=skillsoft%20training&utm_content=&_bk=skillsoft%20training&_bt=&_bm=e&_bn=s&source=7013g000000PkLI&msclkid=0f95640d41211fab9a5e3b29af03e686) and others 
 
-## Etc....
+## Possible Tiered Phased Training
+* This is a draft
+* Potential pre-TPAC (pre-Oct 1) goals
+* Do a training with a pilot test group in early September including representatives of different parts of the W3C community (hosts, countries, WGs, IG, CG, BG, AB, TAG, etc) 
+* Offer a live and/or recorded session to Chairs+ (and other responsible roles)
+* Awareness of existence of the new CEPC across the broader organization (FYI, please read this...)
