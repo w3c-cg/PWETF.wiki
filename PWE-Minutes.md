@@ -1,4 +1,5 @@
 A record of PWE Meeting minutes
+* [2020-08-11](https://www.w3.org/2020/08/11-pwe-minutes.html)
 * [2020-06-30](https://www.w3.org/2020/06/30-pwe-minutes.html)
 * [2020-06-16](https://www.w3.org/2020/06/16-pwe-minutes.html)
 * [2020-06-02](https://www.w3.org/2020/06/02-pwe-minutes.html)
