@@ -1,0 +1,1 @@
+For the training roadmap, please go to [PWE Roadmap](https://github.com/w3c/PWETF/wiki/PWE-Roadmap#training).
