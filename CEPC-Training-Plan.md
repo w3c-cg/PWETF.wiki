@@ -5,7 +5,7 @@ THIS PAGE IS A DRAFT, STUB, IN DEVELOPMENT
 This page contains discussion questions, considerations, and notes to implement action items involved in Training portion of Roadmap.
 
 ## PWE Training Roadmap action items
-* [Training section of PWE Roadmap](https://github.com/w3c/PWETF/wiki/Roadmap#training)
+* [Training section of PWE Roadmap](https://github.com/w3c/PWETF/wiki/PWE-Roadmap#training)
 * Review and discuss additional action items on CEPC training plan
 
 ## Audiences for training
