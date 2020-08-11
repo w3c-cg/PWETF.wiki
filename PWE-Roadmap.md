@@ -1,7 +1,7 @@
 # PWE Roadmap
 
 [DRAFT] The PWE CG has developed an updated [Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc/), which was formally adopted on 17 July 2020.
-There is much to do to operationalize that, including promoting, developing training, and ensuring that processes and practices are established, promoted, and implemented. This DRAFT PWE Roadmap provides a draft of potential next steps, by whom, and when, for discussion in PWE CG's July 14th meeting.
+There is much to do to operationalize that, including promoting, developing training, and ensuring that processes and practices are established, promoted, and implemented. This DRAFT [PWE Roadmap](https://github.com/w3c/PWETF/wiki/PWE-Roadmap) provides potential next steps, by whom, and when, for discussion in PWE CG's July 14th meeting.
 
 Status: 
 * Content of the Roadmap is still in development, and subject to change. 
