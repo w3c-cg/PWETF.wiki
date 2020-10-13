@@ -1,6 +1,6 @@
 # (DRAFT) PWE Training Program on new CEPC
 
-THIS PAGE IS A DRAFT, STUB, IN DEVELOPMENT
+(THIS PAGE NEEDS UPDATING TO ALIGN WITH DECISIONS ALREADY TAKEN IN PWE DISCUSSIONS, AND WITH TRAINING SESSIONS ALREADY IN PROGRESS)
 
 This page contains discussion questions, considerations, and notes to implement action items involved in Training portion of Roadmap.
 
