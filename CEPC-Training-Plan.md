@@ -30,6 +30,6 @@ This page contains discussion questions, considerations, and notes to implement 
 ## Possible Tiered Phased Training
 * This is a draft
 * Potential pre-TPAC (pre-Oct 1) goals
-* Do a training with a pilot test group in early September including representatives of different parts of the W3C community (hosts, countries, WGs, IG, CG, BG, AB, TAG, etc) 
+* (DONE) Do a training with a pilot test group in early September including representatives of different parts of the W3C community (hosts, countries, WGs, IG, CG, BG, AB, TAG, etc) 
 * Offer a live and/or recorded session to Chairs+ (and other responsible roles)
 * Awareness of existence of the new CEPC across the broader organization (FYI, please read this...)
