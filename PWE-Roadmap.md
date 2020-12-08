@@ -19,7 +19,7 @@ Status:
 | Confirm current MIT (possibly other hosts) Ombuds, and ensure that role is limited but not eliminated| Judy/Ralph | 2020 3Q - 4Q 
 | Define interim W3C Ombuds role | Tzviya/Sheila/Ralph | 2020 3Q
 | Define selection criteria for W3C Ombuds | Tzviya/Sheila | 2020 Q3 
-| Identify W3C Legal Entity (LE) Ombuds needs | Judy/Ralph | 2020 Q4
+| Identify W3C Legal Entity (LE) Ombuds needs | Judy/Ralph/Tzviya | 2020 Q4
 | Select new W3C Ombuds | ? | 2021 1Q
 | Provide input to W3C LE Ombuds resourcing | Judy/Ralph | 2021 Q1
 | Plan W3C LE Ombuds selection | ? | 2021 Q2
