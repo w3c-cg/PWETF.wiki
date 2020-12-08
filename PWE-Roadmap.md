@@ -48,7 +48,7 @@ Status:
 | ------------- |:-------------| -----|
 | Gather procedures from other organizations, including principles | Tzviya |2020 Q3
 | Develop brief use case taxonomy reflecting types of risk in international W3C context | PWE CG| 2020 Q3 to Q4
-| Determine types of procedures needed (CEPC-visible?; Ombuds coordination? Other? |PWE CG| 2020 Q3
+| Determine types of procedures needed (CEPC-visible?; Ombuds coordination? Procedures available to Chairs? Other?) |PWE CG| 2020 Q3
 | Draft updated procedures to match updated CEPC | Need PWE volunteer|2020 Q4 |
 | Get legal review | Spec Expts Counsel |2021 Q1
 | Get practical review | Ombuds; poss others? |2021 Q1
