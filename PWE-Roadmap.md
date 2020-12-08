@@ -46,7 +46,7 @@ Status:
 
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
-| Gather procedures from other organizations, including principles |Need PWE volunteer|2020 Q3
+| Gather procedures from other organizations, including principles | Tzviya |2020 Q3
 | Develop brief use case taxonomy reflecting types of risk in international W3C context | PWE CG| 2020 Q3 to Q4
 | Determine types of procedures needed (CEPC-visible?; Ombuds coordination? Other? |PWE CG| 2020 Q3
 | Draft updated procedures to match updated CEPC | Need PWE volunteer|2020 Q4 |
