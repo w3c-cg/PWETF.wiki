@@ -62,13 +62,13 @@ Status:
 
 | Task        | Person           | Date  | Status |
 | ------------- |:-------------| -----| ----- |
-| Ensure that PWE CG itself is better cross-trained in DEI issues | Tzviya, Judy, Jory | 2020 Q3 | Done 20200728?
+| Ensure that PWE CG itself is better cross-trained in DEI issues | Tzviya, Judy, Jory | 2020 Q3 | Done
 | Agree on W3C audiences to train, timeline, approach, depth | PWE CG | 2020 Q3 | Done
 | Plan and develop or outsource CEPC training program | PWE CG, Judy, Tzviya | 2020 Q3 | Done
 | Identify sufficient resources for training program | PWE CG | 2020 Q3 | Done
 | Train W3C staff and Ombuds on new CEPC, test and discuss materials | PWE CG, Judy, Tzviya | 2020 Q3 | Pending
-| Train WG, IG and BG Chairs and TF Facilitators on new CEPC | PWE CG, Judy, Tzviya | 2020 Q3 | Pending
-| Train CG Chairs on new CEPC | PWE CG, Judy, Tzviya | 2020 Q4 |
+| Train WG, IG and BG Chairs and TF Facilitators on new CEPC | PWE CG, Judy, Tzviya | 2020 Q3 | Started during TPAC
+| Train CG Chairs on new CEPC | PWE CG, Judy, Tzviya | 2020 Q4 | 
 | Make CEPC training available to broader W3C community | PWE CG, Judy | 2020 4Q |
 | Offer discussion opportunities at W3C events to discuss DEI issues and activities | PWE & Comm | ongoing |
 | Build resource library to support learning and discussion of CEPC issues, including belonging and discrimination | PWE Volunteer? | 2020 Q3 - Q4 |
