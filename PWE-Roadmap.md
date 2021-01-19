@@ -20,7 +20,7 @@ Status:
 | Define and document interim W3C Ombuds role (identifying needs requirements) | Tzviya/Sheila/Ralph in conjunction with existing ombuds | 2021 1Q
 | Re-present info already gathered from IOA on Ombuds program | Judy/Tzviya | 2021 Q1
 | Define selection criteria and process for W3C Ombuds, and update on W3C site | Tzviya/Sheila | 2021 Q1 
-| Identify W3C Legal Entity (LE) Ombuds needs | Judy/Ralph/Tzviya | 2021 Q2
+| Identify W3C Legal Entity (LE) Ombuds needs | Judy/Ralph/Tzviya in conjunction with W3C legal | 2021 Q2
 | Implement the defined selection process for new W3C Ombuds | PWE | 2021 2Q-3Q
 | Provide input to W3C LE Ombuds resourcing | Judy/Ralph | 2021 Q3
 | Plan W3C LE Ombuds selection | ? | 2021 Q4
