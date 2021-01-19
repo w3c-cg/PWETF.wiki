@@ -23,7 +23,7 @@ Status:
 | Identify W3C Legal Entity (LE) Ombuds needs | Judy/Ralph/Tzviya in conjunction with LE planning, and with W3C legal | 2021 Q2
 | Implement the defined selection process for new W3C Ombuds | (Whatever entity is defined by the selection process) | 2021 2Q-3Q
 | Provide input to W3C LE Ombuds resourcing | Judy/Ralph | 2021 Q3
-| Plan W3C LE Ombuds selection | ? | 2021 Q4
+| Plan W3C LE Ombuds selection; put in place; and communicate throughout the organization  | PWE CG and W3C Communications | 2021 Q4
 
 ## Investigation program
 * Following are draft action items and dates.
