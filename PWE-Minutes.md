@@ -16,6 +16,8 @@ A record of PWE Meeting minutes
 * [2020-02-11](https://www.w3.org/2020/02/11-PWE-minutes.html)
 * [2020-01-28](https://www.w3.org/2020/01/28-pwe-minutes.html)
 * [2020-01-09](https://www.w3.org/2020/01/09-pwe-minutes.html)
+
+## 2019
 * [2019-12-19](https://www.w3.org/2019/12/19-pwe-minutes.html)
 * [2019-12-12](https://www.w3.org/2019/12/12-pwe-minutes.html)
 * [2019-12-05](https://www.w3.org/2019/12/05-pwe-minutes.html)
@@ -27,6 +29,8 @@ A record of PWE Meeting minutes
 * [2019-03-07](https://www.w3.org/2019/03/07-pwe-minutes.html)
 * [2019-02-14](https://www.w3.org/2019/02/14-pwe-minutes.html)
 * [2019-01-10](https://www.w3.org/2019/01/10-pwe-minutes.html)
+
+## 2018
 * [2018-12-13](https://www.w3.org/2018/12/13-pwe-minutes.html)
 * [2018-11-08](https://www.w3.org/2018/11/08-pwe-minutes.html)
 * [2018-10-24](https://www.w3.org/2018/10/24-pwe-minutes.html) (joint meeting with WGE at TPAC)
