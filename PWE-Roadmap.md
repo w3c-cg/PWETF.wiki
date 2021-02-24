@@ -14,7 +14,7 @@ Status:
 ## Ombuds Program
 * Following are draft action items and dates.
 
-| Task        | Person           | Date  |
+| Task        | Person           | Date  | Next Action |
 | ------------- |:-------------| -----|
 | Confirm current MIT (possibly other hosts) Ombuds, and ensure that role is limited but not eliminated| Judy/Ralph | 2021 1Q - 2Q | JB & RS: what and where
 | Define and document interim W3C Ombuds role (identifying needs requirements) | Tzviya/Sheila in conjunction with existing ombuds | 2021 1Q | SM & TS: dev def
