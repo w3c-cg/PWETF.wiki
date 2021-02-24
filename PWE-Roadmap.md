@@ -25,7 +25,7 @@ Status:
 | Provide input to W3C LE Ombuds resourcing | Judy/Ralph | 2021 Q1-Q4 | RS&JB: Raise as needed
 | Plan W3C LE Ombuds selection; put in place; and communicate throughout the organization  | PWE CG and W3C Communications | 2021 Q4 | TBD
 
-** Candidate items for an upcoming PWE CG report back plus feedback request
+** Candidate items for an upcoming (March 16) PWE CG report back plus feedback request. 
 
 ## Investigation program
 * Following are draft action items and dates.
