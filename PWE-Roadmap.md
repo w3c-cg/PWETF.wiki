@@ -17,7 +17,7 @@ Status:
 | Task        | Person           | Date  |
 | ------------- |:-------------| -----|
 | Confirm current MIT (possibly other hosts) Ombuds, and ensure that role is limited but not eliminated| Judy/Ralph | 2021 1Q - 2Q 
-| Define and document interim W3C Ombuds role (identifying needs requirements) | Tzviya/Sheila/Ralph in conjunction with existing ombuds | 2021 1Q
+| Define and document interim W3C Ombuds role (identifying needs requirements) | Tzviya/Sheila in conjunction with existing ombuds | 2021 1Q
 | Re-present info already gathered from IOA on Ombuds program | Judy/Tzviya | 2021 Q1
 | Define selection criteria and process for W3C Ombuds, and update on W3C site | Tzviya/Sheila | 2021 Q1 
 | Identify W3C Legal Entity (LE) Ombuds needs | Judy/Ralph/Tzviya in conjunction with LE planning, and with W3C legal | 2021 Q2
