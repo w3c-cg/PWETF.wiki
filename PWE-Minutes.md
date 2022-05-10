@@ -1,5 +1,6 @@
 A record of PWE Meeting minutes
 ## 2022
+* [2022-05-10](https://www.w3.org/2022/05/10-pwe-minutes.html)
 * [2022-03-29](https://www.w3.org/2022/03/29-pwe-minutes.html)
 * [2022-03-01](https://www.w3.org/2022/03/01-pwe-minutes.html)
 * [2022-02-15](https://www.w3.org/2022/02/15-pwe-minutes.html)
