@@ -1,7 +1,8 @@
 A record of PWE Meeting minutes
 ## 2023
-* [2025-06-20](https://www.w3.org/2023/06/20-pwe-minutes.html)
-* [2025-06-06](https://www.w3.org/2023/06/06-pwe-minutes.html)
+* [2023-09-26](https://www.w3.org/2023/09/26-pwe-minutes.html)
+* [2023-06-20](https://www.w3.org/2023/06/20-pwe-minutes.html)
+* [2023-06-06](https://www.w3.org/2023/06/06-pwe-minutes.html)
 * [2023-05-23](https://www.w3.org/2023/05/23-pwe-minutes.html)
 * [2023-04-25](https://www.w3.org/2023/04/25-pwe-minutes.html)
 * [2023-04-11](https://www.w3.org/2023/04/11-pwe-minutes.html)
